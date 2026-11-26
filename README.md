@@ -30,16 +30,10 @@ Final-year Electrical and Data Engineering student at the Faculty of Engineering
 
 - Built a Power Apps canvas app on SharePoint Lists for tracking IT systems, including login, add, and edit screens and a KPI dashboard.
 - Set up Power Automate flows for login alerts and a daily 17:30 Outlook activity report.
+
 ---
 
 ## Featured Projects
-
-### [AOT Enterprise Architecture Repository (EA Repository)](https://github.com/Vixtoe/Airport-Of-Thailand) | [![Microsoft Power Apps](https://img.shields.io/badge/Power_Apps-Enterprise-0078D4?style=flat-square&logo=microsoftpowerapps&logoColor=white)](https://github.com/Vixtoe/Airport-Of-Thailand)
-`Microsoft Power Apps` | `SharePoint` | `Power Automate` | `Power Fx` | `UI/UX Design`
-- Developed an enterprise-grade tracking, inventory management, and business intelligence reporting application for Airports of Thailand PLC within the Technology and Communications Strategy Department.
-- Built interactive executive dashboards for IT inventory oversight, business alignment mapping, and GRC/PDPA compliance tracking supported by automated daily Outlook reporting flows.
-
----
 
 ### [LAPD Crime Analytics & Predictive Pipeline](https://github.com/Vixtoe/LAPD_Crime_Analytics) | [![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-Launch_App-brightgreen?style=flat-square&logo=dash)](https://lapd-crime-dashboard.onrender.com/)
 `PySpark` | `XGBoost` | `Python` | `Pandas` | `Scikit-Learn` | `Dash / Plotly` | `Render`
@@ -49,21 +43,18 @@ Final-year Electrical and Data Engineering student at the Faculty of Engineering
 
 ---
 
-[**BMW Sales & Revenue Dashboard**](https://github.com/Vixtoe/bmw-sales-dashboard) |
-![GitHub Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)
-
-`Power BI` | `DAX` | `Python` | `Pandas` | `Data Modeling`
-
-* Built a Pandas pipeline that adds a revenue metric to a 50,000-record sales dataset (2010–2024) and standardizes fields for Power BI.
-* Developed an interactive dashboard with DAX measures for total volume, average batch revenue, and regional and powertrain share, finding Electric and Hybrid at about 50% of volume.
-* Documented reproducible run steps and limitations, noting the dataset's near-uniform distributions.
+### [AOT Enterprise Architecture Repository (EA Repository)](https://github.com/Vixtoe/Airport-Of-Thailand) | [![Microsoft Power Apps](https://img.shields.io/badge/Power_Apps-Enterprise-0078D4?style=flat-square&logo=microsoftpowerapps&logoColor=white)](https://github.com/Vixtoe/Airport-Of-Thailand)
+`Microsoft Power Apps` | `SharePoint` | `Power Automate` | `Power Fx` | `UI/UX Design`
+- Developed an enterprise-grade tracking, inventory management, and business intelligence reporting application for Airports of Thailand PLC within the Technology and Communications Strategy Department.
+- Built interactive executive dashboards for IT inventory oversight, business alignment mapping, and GRC/PDPA compliance tracking supported by automated daily Outlook reporting flows.
 
 ---
 
-### [Access Cleanup & Role Mining Tool](https://github.com/Vixtoe/access-cleanup-tool) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-`Python` | `SQL` | `pandas` | `openpyxl` | `IAM` | `RBAC`
-- Built an IAM audit tool on synthetic data that detects offboarding failures, privilege creep, and dormant access.
-- Mined role baselines for RBAC with a 70% coverage threshold and generated an executive Excel audit report.
+### [BMW Sales & Revenue Dashboard](https://github.com/Vixtoe/bmw-sales-dashboard) | ![GitHub Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)
+`Power BI` | `DAX` | `Python` | `Pandas`
+- Built a Pandas pipeline that adds a revenue metric to a 50,000-record sales dataset (2010–2024) and standardizes fields for Power BI.
+- Developed an interactive Power BI dashboard with DAX measures for total volume, average batch revenue, and regional and powertrain share, finding Electric and Hybrid at about 50% of volume.
+- Documented reproducible run steps and limitations, noting the dataset's near-uniform distributions.
 
 ---
 
@@ -81,10 +72,10 @@ Final-year Electrical and Data Engineering student at the Faculty of Engineering
 
 ---
 
-### [WonderQuest: AI-Narrated Learning Prototype](https://github.com/Vixtoe/wonderquest) | [![Figma](https://img.shields.io/badge/Figma-Prototype-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://github.com/Vixtoe/wonderquest)
-`Figma` | `LLM Prompt Design` | `EdTech` | `HCI`
-- Designed an interactive Figma prototype of an AI-narrated learning app for children aged 8 to 10, covering story, minigame, hint, and reward flows.
-- Designed LLM prompt logic for hints that escalate with each attempt without revealing the answer, and documented the design in the repository README.
+### [Access Cleanup & Role Mining Tool](https://github.com/Vixtoe/access-cleanup-tool) | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+`Python` | `SQL` | `pandas` | `openpyxl` | `IAM` | `RBAC`
+- Built an IAM audit tool on synthetic data that detects offboarding failures, privilege creep, and dormant access.
+- Mined role baselines for RBAC with a 70% coverage threshold and generated an executive Excel audit report.
 
 ---
 
@@ -92,6 +83,13 @@ Final-year Electrical and Data Engineering student at the Faculty of Engineering
 `Python` | `Pandas` | `Scikit-Learn` | `ggplot2`
 - Engineered an end-to-end machine learning regression pipeline on 5,000+ movie records, evaluating Linear, Ridge, and Lasso algorithms via cross-validation to optimize rating predictions.
 - Validated model performance using Ridge regression to achieve a 0.21 test Mean Squared Error (MSE), establishing key predictive features for media score forecasting.
+
+---
+
+### [WonderQuest: AI-Narrated Learning Prototype](https://github.com/Vixtoe/wonderquest) | [![Figma](https://img.shields.io/badge/Figma-Prototype-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://github.com/Vixtoe/wonderquest)
+`Figma` | `LLM Prompt Design` | `EdTech` | `HCI`
+- Designed an interactive Figma prototype of an AI-narrated learning app for children aged 8 to 10, covering story, minigame, hint, and reward flows.
+- Designed LLM prompt logic for hints that escalate with each attempt without revealing the answer, and documented the design in the repository README.
 
 ---
 
