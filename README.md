@@ -49,14 +49,14 @@ Final-year Electrical and Data Engineering student at the Faculty of Engineering
 
 ---
 
-[![BMW Sales & Revenue Dashboard](https://img.shields.io/badge/BMW_Sales_Dashboard-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vixtoe/bmw-sales-dashboard)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+[**BMW Sales & Revenue Dashboard**](https://github.com/Vixtoe/bmw-sales-dashboard) |
+![GitHub Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)
 
-* Built a Pandas pipeline and interactive Power BI dashboard for a 50,000-record sales dataset (2010–2024), with DAX measures for volume, revenue, and regional and powertrain share.
-* Documented reproducible run steps and dataset limitations, including near-uniform distributions that limit real-world conclusions.
+`Power BI` | `DAX` | `Python` | `Pandas` | `Data Modeling`
+
+* Built a Pandas pipeline that adds a revenue metric to a 50,000-record sales dataset (2010–2024) and standardizes fields for Power BI.
+* Developed an interactive dashboard with DAX measures for total volume, average batch revenue, and regional and powertrain share, finding Electric and Hybrid at about 50% of volume.
+* Documented reproducible run steps and limitations, noting the dataset's near-uniform distributions.
 
 ---
 
