@@ -19,6 +19,7 @@ Final-year Electrical and Data Engineering student at the Faculty of Engineering
 | **Data Engineering & Backend** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![ETL](https://img.shields.io/badge/ETL_Pipelines-4B5563?style=flat-square) ![Data Modeling](https://img.shields.io/badge/Data_Modeling-4B5563?style=flat-square) ![3NF](https://img.shields.io/badge/3NF_Relational_Design-4B5563?style=flat-square) |
 | **Automation & Low-Code** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white) ![Power Apps](https://img.shields.io/badge/Power_Apps-0078D4?style=flat-square&logo=microsoftpowerapps&logoColor=white) ![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logoColor=white) ![LLM Prompt Design](https://img.shields.io/badge/LLM_Prompt_Design-4B5563?style=flat-square) |
 | **Cloud & Tools** | ![AWS Amplify](https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat-square&logo=amazonaws&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+
 ---
 
 ## Work Experience
@@ -54,6 +55,14 @@ Final-year Electrical and Data Engineering student at the Faculty of Engineering
 - Built a Pandas pipeline that adds a revenue metric to a 50,000-record sales dataset (2010–2024) and standardizes fields for Power BI.
 - Developed an interactive Power BI dashboard with DAX measures for total volume, average batch revenue, and regional and powertrain share, finding Electric and Hybrid at about 50% of volume.
 - Documented reproducible run steps and limitations, noting the dataset's near-uniform distributions.
+
+---
+
+### [BMW Sales KPI Report: n8n Workflow](https://github.com/Vixtoe/bmw-sales-n8n-kpi-report) | ![GitHub Repo](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)
+`n8n` | `OpenAI API` | `Google Sheets` | `Gmail`
+- Built an n8n workflow that validates 50,000 sales records, aggregates a Region + Year KPI table, and emails an HTML report through Gmail.
+- Added an LLM summary step with a schema check and fallback, so the report still sends when the model output fails validation.
+- Logged each run to a separate History tab and documented setup, design decisions, and known limitations.
 
 ---
 
