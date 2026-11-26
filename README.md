@@ -49,8 +49,11 @@ Final-year Electrical and Data Engineering student at the Faculty of Engineering
 
 ---
 
-[BMW Sales & Revenue Dashboard](https://github.com/Vixtoe/bmw-sales-dashboard) |
-`Power BI` | `DAX` | `Python` | `Pandas`
+[![BMW Sales & Revenue Dashboard](https://img.shields.io/badge/BMW_Sales_Dashboard-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vixtoe/bmw-sales-dashboard)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 * Built a Pandas pipeline and interactive Power BI dashboard for a 50,000-record sales dataset (2010–2024), with DAX measures for volume, revenue, and regional and powertrain share.
 * Documented reproducible run steps and dataset limitations, including near-uniform distributions that limit real-world conclusions.
